@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software.md",
+                "file": "-- Welcome.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Software"
+              "title": "-- Welcome"
             }
           }
         ]
@@ -31,10 +31,14 @@
             "id": "49b1a854f62f28bf",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Software.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Software"
             }
           }
         ]
@@ -196,10 +200,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "5016f0455e17c8a3",
+  "active": "49b1a854f62f28bf",
   "lastOpenFiles": [
-    "Software.md",
     "-- Welcome.md",
+    "Software.md",
     "Untitled"
   ]
 }
