@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "-- Welcome.md",
+                "file": "Software.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "-- Welcome"
+              "title": "Software"
             }
           }
         ]
@@ -196,8 +196,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "49b1a854f62f28bf",
+  "active": "5016f0455e17c8a3",
   "lastOpenFiles": [
-    "-- Welcome.md"
+    "Software.md",
+    "-- Welcome.md",
+    "Untitled"
   ]
 }
